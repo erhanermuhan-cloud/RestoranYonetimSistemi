@@ -149,12 +149,26 @@ Kurulum betiğini mevcut verilerinizi içeren bir veritabanında çalıştırmad
 
 ## 📸 Uygulama Ekran Görüntüleri
 
-- Ana Kontrol Paneli
-- Masa Rezervasyonu
-- Restoran Menüsü
-- Sipariş Yönetimi
-- Mutfak Ekranı
-- Hesap Bölme ve Ödeme
+### Ana Kontrol Paneli
+![Ana Sayfa](screenshots/anasayfa.png.png)
+
+### Masa Rezervasyonu
+![Rezervasyon](screenshots/rezervasyon.png.png)
+
+### Rezervasyon Listesi
+![Rezervasyon Listesi](screenshots/rezervasyonlistesi.png.png)
+
+### Restoran Menüsü
+![Menü](screenshots/menu.png.png)
+
+### Sipariş Yönetimi
+![Sipariş](screenshots/siparis.png.png)
+
+### Mutfak Ekranı
+![Mutfak](screenshots/mutfak.png.png)
+
+### Hesap Bölme ve Ödeme
+![Hesap Bölme](screenshots/hesap.png.png)
 
 ## 🎓 Akademik Proje
 
